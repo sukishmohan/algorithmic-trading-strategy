@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache and temporary files
+market_data_cache.pkl
+*.txt
+*.log
+
+# Generated outputs (can be regenerated)
+equity_curve.png
+wfa_results.png
+
+# OS
+.DS_Store
+Thumbs.db
